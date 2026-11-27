@@ -1,0 +1,70 @@
+{
+  "path": "/",
+  "title": "Welcome",
+  "description": "Sample home page built from JSON blocks.",
+  "sections": [
+    {
+      "id": "hero",
+      "padding": "lg",
+      "background": "dark",
+      "columns": [
+        {
+          "span": 12,
+          "blocks": [
+            { "type": "heading", "props": { "text": "Build pages from blocks", "level": 1, "align": "center" } },
+            { "type": "text", "props": { "body": "Each page is a list of sections, each section has columns on a 12-column grid.", "align": "center" } },
+            { "type": "button", "props": { "label": "About us", "href": "/about", "variant": "primary", "align": "center" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-column",
+      "padding": "md",
+      "background": "none",
+      "columns": [
+        {
+          "span": 6,
+          "blocks": [
+            { "type": "heading", "props": { "text": "Two columns", "level": 2 } },
+            { "type": "text", "props": { "body": "Left column, half of the 12-column grid." } }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            { "type": "image", "props": { "src": "/window.svg", "alt": "Sample image" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-column",
+      "padding": "md",
+      "background": "muted",
+      "columns": [
+        {
+          "span": 4,
+          "blocks": [
+            { "type": "heading", "props": { "text": "Fast", "level": 3 } },
+            { "type": "text", "props": { "body": "Pages are rendered from validated JSON." } }
+          ]
+        },
+        {
+          "span": 4,
+          "blocks": [
+            { "type": "heading", "props": { "text": "Flexible", "level": 3 } },
+            { "type": "text", "props": { "body": "Change the columns and blocks without changing code." } }
+          ]
+        },
+        {
+          "span": 4,
+          "blocks": [
+            { "type": "heading", "props": { "text": "Simple", "level": 3 } },
+            { "type": "text", "props": { "body": "Each block type is one React component." } }
+          ]
+        }
+      ]
+    }
+  ]
+}

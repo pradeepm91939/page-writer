@@ -1,0 +1,27 @@
+{
+  "path": "/about",
+  "title": "About us",
+  "description": "About this sample site.",
+  "sections": [
+    {
+      "id": "intro",
+      "padding": "md",
+      "background": "none",
+      "columns": [
+        {
+          "span": 8,
+          "blocks": [
+            { "type": "heading", "props": { "text": "About us", "level": 1 } },
+            { "type": "text", "props": { "body": "This page is stored as JSON in content/pages/about.json and rendered by the same block system as the home page." } }
+          ]
+        },
+        {
+          "span": 4,
+          "blocks": [
+            { "type": "button", "props": { "label": "Back to home", "href": "/", "variant": "secondary" } }
+          ]
+        }
+      ]
+    }
+  ]
+}
