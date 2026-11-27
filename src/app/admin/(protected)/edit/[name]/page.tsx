@@ -32,3 +32,6 @@ export default async function EditPage({
     </section>
   );
 }
+
+// Admin pages depend on the signed-in user, so they block on the server instead of prerendering.
+export const instant = false;

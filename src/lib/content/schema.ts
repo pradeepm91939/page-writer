@@ -62,6 +62,15 @@ export const pageSchema = z.object({
   sections: z.array(sectionSchema),
 });
 
+// Site-wide settings, stored in content/site.json. Logo is a public path such as /uploads/logo-123.png.
+export const siteSchema = z.object({
+  name: z.string().min(1),
+  tagline: z.string().default(""),
+  description: z.string().default(""),
+  logo: z.string().default(""),
+});
+
+export type SiteSettings = z.infer<typeof siteSchema>;
 export type Block = z.infer<typeof blockSchema>;
 export type Column = z.infer<typeof columnSchema>;
 export type Section = z.infer<typeof sectionSchema>;

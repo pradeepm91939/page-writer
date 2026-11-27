@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { signIn } from "@/auth";
+import { GoogleSignInButton } from "./google-sign-in-button";
 
 // Reads the ?error= query. Kept in its own component inside <Suspense> so the
 // rest of the login page can be prerendered.
@@ -19,11 +19,6 @@ export default function LoginPage({
 }: {
   searchParams: Promise<{ error?: string }>;
 }) {
-  async function loginWithGoogle() {
-    "use server";
-    await signIn("google", { redirectTo: "/admin" });
-  }
-
   return (
     <main className="flex min-h-screen items-center justify-center bg-zinc-50 p-4">
       <div className="w-full max-w-sm rounded-lg bg-white p-8 shadow">
@@ -34,14 +29,7 @@ export default function LoginPage({
           <LoginError searchParams={searchParams} />
         </Suspense>
 
-        <form action={loginWithGoogle}>
-          <button
-            type="submit"
-            className="w-full rounded-md bg-zinc-900 px-4 py-2.5 font-medium text-white hover:bg-zinc-700"
-          >
-            Sign in with Google
-          </button>
-        </form>
+        <GoogleSignInButton />
       </div>
     </main>
   );

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllPages, getPageByPath } from "@/lib/content/pages";
+import { getSiteSettings } from "@/lib/content/site";
 import { PageRenderer } from "@/components/page-renderer";
+import { SiteFooter, SiteHeader } from "@/components/layout/site-header";
 
 type RouteProps = { params: Promise<{ slug?: string[] }> };
 
@@ -20,14 +22,28 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: RouteProps): Promise<Metadata> {
   const { slug } = await params;
-  const page = await getPageByPath(toPath(slug));
+  const [page, site] = await Promise.all([getPageByPath(toPath(slug)), getSiteSettings()]);
   if (!page) return {};
-  return { title: page.title, description: page.description };
+  return {
+    title: `${page.title} | ${site.name}`,
+    description: page.description || site.description,
+  };
 }
 
 export default async function Page({ params }: RouteProps) {
   const { slug } = await params;
-  const page = await getPageByPath(toPath(slug));
+  const [page, site, pages] = await Promise.all([
+    getPageByPath(toPath(slug)),
+    getSiteSettings(),
+    getAllPages(),
+  ]);
   if (!page) notFound();
-  return <PageRenderer page={page} />;
+
+  return (
+    <>
+      <SiteHeader site={site} pages={pages} />
+      <PageRenderer page={page} />
+      <SiteFooter site={site} />
+    </>
+  );
 }
