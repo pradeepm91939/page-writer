@@ -30,142 +30,91 @@
     "gtmContainerId": ""
   },
   "header": {
-    "menu": [],
+    "menu": [
+      {
+        "label": "",
+        "href": "",
+        "children": []
+      }
+    ],
     "views": {
       "desktop": {
         "sticky": false,
-        "rows": [
+        "top": [
           {
+            "id": "row-mx3bam2v-mvg2",
+            "padding": "sm",
+            "background": "none",
+            "bgColor": "",
             "height": {
               "mode": "auto",
-              "px": 72
+              "px": 200
             },
-            "background": "white",
             "columns": [
               {
-                "span": 4,
-                "justify": "start",
-                "widgets": [
+                "span": 3,
+                "justify": "end",
+                "blocks": [
                   {
-                    "type": "logo",
+                    "type": "image",
                     "props": {
-                      "size": "md"
+                      "src": "https://res.cloudinary.com/mf5hlu9r/image/upload/v1796045863/header/eiuwhcvulsvyaxdtd0gu.jpg",
+                      "alt": ""
                     }
                   }
                 ]
               },
               {
-                "span": 8,
-                "justify": "end",
-                "widgets": [
+                "span": 3,
+                "justify": "start",
+                "blocks": [
                   {
-                    "type": "nav",
+                    "type": "text",
                     "props": {
-                      "style": "inline"
-                    }
-                  },
-                  {
-                    "type": "button",
-                    "props": {
-                      "label": "Get a quote",
-                      "href": "/contact",
-                      "variant": "primary"
+                      "body": "Write your text here.",
+                      "align": "center",
+                      "color": ""
                     }
                   }
                 ]
+              },
+              {
+                "span": 3,
+                "justify": "start",
+                "blocks": [
+                  {
+                    "type": "contact",
+                    "props": {
+                      "item": "phone"
+                    }
+                  }
+                ]
+              },
+              {
+                "span": 3,
+                "justify": "start",
+                "blocks": []
               }
             ]
           }
-        ]
+        ],
+        "main": []
       },
       "tablet": {
         "sticky": true,
-        "rows": [
-          {
-            "height": {
-              "mode": "auto",
-              "px": 72
-            },
-            "background": "white",
-            "columns": [
-              {
-                "span": 6,
-                "justify": "start",
-                "widgets": [
-                  {
-                    "type": "logo",
-                    "props": {
-                      "size": "md"
-                    }
-                  }
-                ]
-              },
-              {
-                "span": 6,
-                "justify": "end",
-                "widgets": [
-                  {
-                    "type": "nav",
-                    "props": {
-                      "style": "menu"
-                    }
-                  }
-                ]
-              }
-            ]
-          }
-        ]
+        "top": [],
+        "main": []
       },
       "mobile": {
         "sticky": true,
-        "rows": [
-          {
-            "height": {
-              "mode": "auto",
-              "px": 72
-            },
-            "background": "white",
-            "columns": [
-              {
-                "span": 4,
-                "justify": "start",
-                "widgets": [
-                  {
-                    "type": "logo",
-                    "props": {
-                      "size": "lg"
-                    }
-                  }
-                ]
-              },
-              {
-                "span": 4,
-                "justify": "end",
-                "widgets": [
-                  {
-                    "type": "nav",
-                    "props": {
-                      "style": "menu"
-                    }
-                  }
-                ]
-              },
-              {
-                "span": 4,
-                "justify": "start",
-                "widgets": []
-              }
-            ]
-          }
-        ]
+        "top": [],
+        "main": []
       }
     }
   },
   "footer": {
-    "about": "",
-    "columns": [],
-    "showContact": true,
-    "showSocial": true,
+    "top": [],
+    "middle": [],
     "copyright": ""
   },
   "floatingWhatsApp": true
