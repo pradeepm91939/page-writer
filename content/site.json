@@ -30,11 +30,136 @@
     "gtmContainerId": ""
   },
   "header": {
-    "showContactBar": true,
-    "sticky": true,
     "menu": [],
-    "ctaLabel": "",
-    "ctaHref": ""
+    "views": {
+      "desktop": {
+        "sticky": false,
+        "rows": [
+          {
+            "height": {
+              "mode": "auto",
+              "px": 72
+            },
+            "background": "white",
+            "columns": [
+              {
+                "span": 4,
+                "justify": "start",
+                "widgets": [
+                  {
+                    "type": "logo",
+                    "props": {
+                      "size": "md"
+                    }
+                  }
+                ]
+              },
+              {
+                "span": 8,
+                "justify": "end",
+                "widgets": [
+                  {
+                    "type": "nav",
+                    "props": {
+                      "style": "inline"
+                    }
+                  },
+                  {
+                    "type": "button",
+                    "props": {
+                      "label": "Get a quote",
+                      "href": "/contact",
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "tablet": {
+        "sticky": true,
+        "rows": [
+          {
+            "height": {
+              "mode": "auto",
+              "px": 72
+            },
+            "background": "white",
+            "columns": [
+              {
+                "span": 6,
+                "justify": "start",
+                "widgets": [
+                  {
+                    "type": "logo",
+                    "props": {
+                      "size": "md"
+                    }
+                  }
+                ]
+              },
+              {
+                "span": 6,
+                "justify": "end",
+                "widgets": [
+                  {
+                    "type": "nav",
+                    "props": {
+                      "style": "menu"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "mobile": {
+        "sticky": true,
+        "rows": [
+          {
+            "height": {
+              "mode": "auto",
+              "px": 72
+            },
+            "background": "white",
+            "columns": [
+              {
+                "span": 4,
+                "justify": "start",
+                "widgets": [
+                  {
+                    "type": "logo",
+                    "props": {
+                      "size": "lg"
+                    }
+                  }
+                ]
+              },
+              {
+                "span": 4,
+                "justify": "end",
+                "widgets": [
+                  {
+                    "type": "nav",
+                    "props": {
+                      "style": "menu"
+                    }
+                  }
+                ]
+              },
+              {
+                "span": 4,
+                "justify": "start",
+                "widgets": []
+              }
+            ]
+          }
+        ]
+      }
+    }
   },
   "footer": {
     "about": "",
