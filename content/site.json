@@ -2,5 +2,46 @@
   "name": "My Business",
   "tagline": "Your tagline here",
   "description": "A short description of the business for search engines.",
-  "logo": ""
+  "logo": "/uploads/logo-1796036221347.jpg",
+  "favicon": "",
+  "phones": [],
+  "whatsapp": [],
+  "emails": [],
+  "addresses": [],
+  "openingHours": [],
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "youtube": "",
+    "x": "",
+    "tiktok": ""
+  },
+  "seo": {
+    "siteUrl": "",
+    "defaultDescription": "",
+    "keywords": "",
+    "ogImage": "",
+    "robots": "index",
+    "googleSiteVerification": ""
+  },
+  "analytics": {
+    "gaMeasurementId": "",
+    "gtmContainerId": ""
+  },
+  "header": {
+    "showContactBar": true,
+    "sticky": true,
+    "menu": [],
+    "ctaLabel": "",
+    "ctaHref": ""
+  },
+  "footer": {
+    "about": "",
+    "columns": [],
+    "showContact": true,
+    "showSocial": true,
+    "copyright": ""
+  },
+  "floatingWhatsApp": true
 }
