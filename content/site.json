@@ -4,6 +4,7 @@
   "description": "A short description of the business for search engines.",
   "logo": "https://res.cloudinary.com/mf5hlu9r/image/upload/v1796037259/site/ay8bptkuvi8ndsomekjl.webp",
   "favicon": "",
+  "services": [],
   "phones": [],
   "whatsapp": [],
   "emails": [],
@@ -40,7 +41,7 @@
     "views": {
       "desktop": {
         "sticky": false,
-        "top": [
+        "rows": [
           {
             "id": "row-mx3bam2v-mvg2",
             "padding": "sm",
@@ -50,71 +51,75 @@
               "mode": "auto",
               "px": 200
             },
-            "columns": [
+            "marginTop": 0,
+            "marginBottom": 0,
+            "gap": 16,
+            "width": "contained",
+            "widgets": [
               {
-                "span": 3,
-                "justify": "end",
-                "blocks": [
-                  {
-                    "type": "image",
-                    "props": {
-                      "src": "https://res.cloudinary.com/mf5hlu9r/image/upload/v1796045863/header/eiuwhcvulsvyaxdtd0gu.jpg",
-                      "alt": ""
-                    }
+                "layout": {
+                  "offset": 3,
+                  "span": 3,
+                  "height": 0,
+                  "marginTop": 0
+                },
+                "style": {
+                  "background": "",
+                  "textColor": "",
+                  "radius": 0,
+                  "shadow": "none",
+                  "padding": 0,
+                  "borderWidth": 0,
+                  "borderColor": ""
+                },
+                "block": {
+                  "type": "text",
+                  "props": {
+                    "body": "Write your text here.",
+                    "align": "center",
+                    "color": ""
                   }
-                ]
+                }
               },
               {
-                "span": 3,
-                "justify": "start",
-                "blocks": [
-                  {
-                    "type": "text",
-                    "props": {
-                      "body": "Write your text here.",
-                      "align": "center",
-                      "color": ""
-                    }
+                "layout": {
+                  "offset": 6,
+                  "span": 3,
+                  "height": 0,
+                  "marginTop": 0
+                },
+                "style": {
+                  "background": "",
+                  "textColor": "",
+                  "radius": 0,
+                  "shadow": "none",
+                  "padding": 0,
+                  "borderWidth": 0,
+                  "borderColor": ""
+                },
+                "block": {
+                  "type": "contact",
+                  "props": {
+                    "item": "phone"
                   }
-                ]
-              },
-              {
-                "span": 3,
-                "justify": "start",
-                "blocks": [
-                  {
-                    "type": "contact",
-                    "props": {
-                      "item": "phone"
-                    }
-                  }
-                ]
-              },
-              {
-                "span": 3,
-                "justify": "start",
-                "blocks": []
+                }
               }
             ]
           }
-        ],
-        "main": []
+        ]
       },
       "tablet": {
         "sticky": true,
-        "top": [],
-        "main": []
+        "rows": []
       },
       "mobile": {
         "sticky": true,
-        "top": [],
-        "main": []
+        "rows": []
       }
     }
   },
   "footer": {
-    "top": [],
-    "middle": [],
+    "rows": [],
     "copyright": ""
   },
   "floatingWhatsApp": true
